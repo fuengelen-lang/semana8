@@ -1,0 +1,7 @@
+5 prácticas de seguridad para plataformas digitales comunitarias:
+
+1. No exponer datos personales de los usuarios en interfaces públicas ni en registros accesibles sin control.
+2. Proteger las credenciales de acceso con contraseñas fuertes y únicas para cada servicio o administrador.
+3. Usar conexiones seguras (HTTPS) para que la información transmitida entre el usuario y el servidor viaje cifrada.
+4. Registrar los accesos al sistema para poder detectar actividad sospechosa o no autorizada.
+5. Limitar el acceso a información sensible según el rol de cada persona, evitando que todos los usuarios tengan los mismos permisos.

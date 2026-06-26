@@ -1,0 +1,8 @@
+Comando: uname -a
+Muestra información completa del sistema operativo: nombre del kernel, versión, arquitectura del procesador y fecha de compilación. Es útil para saber exactamente qué sistema está corriendo en el servidor.
+
+Comando: whoami
+Muestra el nombre del usuario con el que se está trabajando en ese momento. Es útil para saber si se tienen permisos de administrador o si se está operando con una cuenta limitada.
+
+¿Por qué es útil conocer esta información?
+Cuando se administra un servidor, conocer la versión del sistema y el usuario activo ayuda a detectar configuraciones incorrectas, aplicar actualizaciones de seguridad adecuadas y evitar errores por trabajar con permisos equivocados.
